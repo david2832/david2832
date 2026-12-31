@@ -1,12 +1,8 @@
-### Hi, I'm Kuei-Hsin.
-
-I'm interested in embedded AI, efficient inference systems, and computer vision.
+Interested in embedded AI, efficient inference systems, and computer vision.
 
 ### Currently Exploring
 
-- AI Runtime Internals
-- Graph Execution & Memory Planning
-- Heterogeneous Computing
-- Hardware-aware Optimization
-
-Exploring how AI systems work under the hood.
+- AI runtime internals
+- Graph execution and memory planning
+- Heterogeneous computing
+- Hardware-aware optimization
